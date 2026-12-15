@@ -1,7 +1,7 @@
 # Chat Application demo
 This is an example of a websocket-based NodeJS application developed in an Okteto Cloud development environment.
 
-1. Install the [Okteto CLI](https://okteto.com/docs/getting-started/installation)
+1. Install the [Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/)
 
 1. Connect your CLI to your [Okteto Cloud](https://cloud.okteto.com) account: 
       
